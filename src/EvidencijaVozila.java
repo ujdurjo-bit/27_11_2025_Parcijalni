@@ -29,9 +29,9 @@ public class EvidencijaVozila {
             File file = new File(datoteka);
             FileReader reader = new FileReader(file);
 
-            int character;
-            while ((character = reader.read()) != -1) {
-                System.out.print((char) character);
+            int i;
+            while ((i = reader.read()) != -1) {
+                System.out.print((char) i);
             }
 
             reader.close();
